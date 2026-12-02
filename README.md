@@ -14,9 +14,10 @@ Ingeniero de software especializado en desarrollo móvil multiplataforma y nativ
 | [wallet-digital-ios](https://github.com/Alessandrorg/wallet-digital-ios) | Primera versión nativa: login PKCE, App Attest, Face ID, OCR y Core ML | Swift · SwiftUI · MVVM |
 | [wallet-digital-backend](https://github.com/Alessandrorg/wallet-digital-backend) | API con BFF de login, App Attest, firma electrónica, credenciales con QR y notificaciones | NestJS · MongoDB · Redis · Socket.IO |
 | [wallet-digital-web](https://github.com/Alessandrorg/wallet-digital-web) | Portal web con unidad de documentos y firma sobre PDF | Nuxt 4 · Vue 3 · Pinia · Tailwind |
+| [keycloak-extensions](https://github.com/Alessandrorg/keycloak-extensions) | Extensiones SSO: login con e.firma, 2FA por OTP, validación de registro, sincronización de usuarios, IdP OIDC externo y API REST | Java · Keycloak 26 SPI · Maven |
 | [lit-banca-components](https://github.com/Alessandrorg/lit-banca-components) | Web Components para banca digital con deep links precargados y asistente virtual · [demo](https://alessandrorg.github.io/lit-banca-components/) | Lit · JavaScript · Vitest · GitHub Actions |
 
-> Los proyectos de la wallet son copias de portafolio de proyectos reales: sin configuraciones, llaves ni datos del cliente.
+> Los proyectos de la wallet y las extensiones de Keycloak son copias de portafolio de proyectos reales: sin configuraciones, llaves ni datos del cliente.
 
 ## Tecnologías
 
